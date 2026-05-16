@@ -1,0 +1,64 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+
+    <!-- Link a Tailwind CSS (sin necesidad de instalarlo ni configurarlo);
+     Al usar la CDN, el navegador tiene que descargar toda la biblioteca de Tailwind (que es muy pesada), 
+     lo que hace que tu página cargue lento y afecte tu posicionamiento SEO, pero es una forma rápida y fácil de usar Tailwind sin configuración.
+     Para proyectos más grandes, es recomendable instalar Tailwind localmente y configurar un proceso de construcción para optimizar el CSS generado.
+    -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<!-- Se formó el link con Tailwind CSS para las clases (estas deben ser como estan ahí) -->
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-4">
+    
+    <div class="w-full max-w-sm bg-white rounded-4xl shadow-2xl p-4">
+        <div class="mb-4">
+            <h1 class="text-sm mb-6 text-slate-500 font-bold text-center ">BASIC CALCULATOR</h1>
+
+            <div id="display" class="w-full h-24 bg-slate-900 text-white rounded-2xl px-4 flex items-center justify-end text-4xl font-semibold overflow-hidden">
+                0
+            </div>
+        </div> 
+
+        <div class="grid grid-cols-4 gap-3"> <!-- Grid con espacio entre columnas -->
+
+            <!-- En orden -->
+            
+            <!-- Fila 1 -->
+            <button class="btn-func bg-slate-200 hover:bg-slate-300 text-slate-800">AC</button>
+            <button class="btn-func bg-slate-200 hover:bg-slate-300 text-slate-800">DEL</button>
+            <button class="btn-func bg-slate-200 hover:bg-slate-300 text-slate-800">%</button>
+            <button class="btn-op bg-blue-400 hover:bg-blue-500 text-white">/</button>
+            <!-- Fila 2 -->
+            <button class="btn-num">7</button>
+            <button class="btn-num">8</button>
+            <button class="btn-num">9</button>
+            <button class="btn-op bg-blue-400 hover:bg-blue-500 text-white">x</button>
+            <!-- Fila 3 -->
+            <button class="btn-num">4</button>
+            <button class="btn-num">5</button>
+            <button class="btn-num">6</button>
+            <button class="btn-op bg-blue-400 hover:bg-blue-500 text-white">-</button>
+            <!-- Fila 4 -->
+            <button class="btn-num">1</button>
+            <button class="btn-num">2</button>
+            <button class="btn-num">3</button>
+            <button class="btn-op bg-blue-400 hover:bg-blue-500 text-white">+</button>
+            <!-- Fila 5 -->
+            <button class="btn-num col-span-2">0</button>
+            <button class="btn-num">.</button>
+            <button id="equals" class="bg-pink-400 hover:bg-pink-500 text-white rounded-2xl h-16 text-2xl font-bold shadow-md transition active:scale-95">=</button>
+        </div>
+    </div>
+     
+    <script src="calculadora_clase_4.js"></script>
+</body>
+
+</html>
